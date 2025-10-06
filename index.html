@@ -1,0 +1,204 @@
+<div class="container mx-auto max-w-4xl p-4 sm:p-6 md:p-8">
+
+  <main class="bg-white p-6 sm:p-8 rounded-2xl shadow-lg">
+    <h1 class="text-3xl font-bold mb-8 text-center text-gray-900">Generador de OC LATINGRÁFICA</h1>
+
+    <form id="workOrderForm">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6">
+        <div class="md:col-span-2">
+          <label for="titulo_libro" class="form-label">TÍTULO DEL LIBRO</label>
+          <div class="input-group">
+            <input type="text" id="titulo_libro" name="TÍTULO DEL LIBRO" class="input-field">
+            <button type="button" class="voice-btn" data-target="titulo_libro">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M5 3a3 3 0 0 1 6 0v5a3 3 0 0 1-6 0V3z" />
+                <path d="M3.5 6.5A.5.5 0 0 1 4 7v1a4 4 0 0 0 8 0V7a.5.5 0 0 1 1 0v1a5 5 0 0 1-4.5 4.975V15h3a.5.5 0 0 1 0 1h-7a.5.5 0 0 1 0-1h3v-2.025A5 5 0 0 1 3 8V7a.5.5 0 0 1 .5-.5z" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div>
+          <label for="pn" class="form-label">PN°</label>
+          <div class="input-group">
+            <input type="text" id="pn" name="PN°" class="input-field">
+            <button type="button" class="voice-btn" data-target="pn">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                <path d="M5 3a3 3 0 0 1 6 0v5a3 3 0 0 1-6 0V3z" />
+                <path d="M3.5 6.5A.5.5 0 0 1 4 7v1a4 4 0 0 0 8 0V7a.5.5 0 0 1 1 0v1a5 5 0 0 1-4.5 4.975V15h3a.5.5 0 0 1 0 1h-7a.5.5 0 0 1 0-1h3v-2.025A5 5 0 0 1 3 8V7a.5.5 0 0 1 .5-.5z" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <section class="form-section">
+        <h2 class="section-title">Características del trabajo</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6">
+          <div>
+            <label for="tirada" class="form-label">Tirada</label>
+            <div class="input-group">
+              <input type="text" id="tirada" name="Tirada" class="input-field">
+              <button type="button" class="voice-btn" data-target="tirada">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M5 3a3 3 0 0 1 6 0v5a3 3 0 0 1-6 0V3z" />
+                  <path d="M3.5 6.5A.5.5 0 0 1 4 7v1a4 4 0 0 0 8 0V7a.5.5 0 0 1 1 0v1a5 5 0 0 1-4.5 4.975V15h3a.5.5 0 0 1 0 1h-7a.5.5 0 0 1 0-1h3v-2.025A5 5 0 0 1 3 8V7a.5.5 0 0 1 .5-.5z" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div>
+            <label for="formato_cerrado" class="form-label">Formato cerrado</label>
+            <div class="input-group">
+              <input type="text" id="formato_cerrado" name="Formato cerrado" class="input-field">
+              <button type="button" class="voice-btn" data-target="formato_cerrado">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M5 3a3 3 0 0 1 6 0v5a3 3 0 0 1-6 0V3z" />
+                  <path d="M3.5 6.5A.5.5 0 0 1 4 7v1a4 4 0 0 0 8 0V7a.5.5 0 0 1 1 0v1a5 5 0 0 1-4.5 4.975V15h3a.5.5 0 0 1 0 1h-7a.5.5 0 0 1 0-1h3v-2.025A5 5 0 0 1 3 8V7a.5.5 0 0 1 .5-.5z" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div>
+            <label for="paginas" class="form-label">Páginas</label>
+            <div class="input-group">
+              <input type="text" id="paginas" name="Páginas" class="input-field">
+              <button type="button" class="voice-btn" data-target="paginas">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M5 3a3 3 0 0 1 6 0v5a3 3 0 0 1-6 0V3z" />
+                  <path d="M3.5 6.5A.5.5 0 0 1 4 7v1a4 4 0 0 0 8 0V7a.5.5 0 0 1 1 0v1a5 5 0 0 1-4.5 4.975V15h3a.5.5 0 0 1 0 1h-7a.5.5 0 0 1 0-1h3v-2.025A5 5 0 0 1 3 8V7a.5.5 0 0 1 .5-.5z" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div>
+            <label for="colores_interior" class="form-label">Colores interior</label>
+            <div class="input-group">
+              <input type="text" id="colores_interior" name="Colores interior" class="input-field">
+              <button type="button" class="voice-btn" data-target="colores_interior">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M5 3a3 3 0 0 1 6 0v5a3 3 0 0 1-6 0V3z" />
+                  <path d="M3.5 6.5A.5.5 0 0 1 4 7v1a4 4 0 0 0 8 0V7a.5.5 0 0 1 1 0v1a5 5 0 0 1-4.5 4.975V15h3a.5.5 0 0 1 0 1h-7a.5.5 0 0 1 0-1h3v-2.025A5 5 0 0 1 3 8V7a.5.5 0 0 1 .5-.5z" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="md:col-span-2">
+            <label for="acabados_interior" class="form-label">Acabados interior (puntillado paralelo al lomo, etc.)</label>
+            <div class="input-group">
+              <input type="text" id="acabados_interior" name="Acabados interior" class="input-field">
+              <button type="button" class="voice-btn" data-target="acabados_interior">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M5 3a3 3 0 0 1 6 0v5a3 3 0 0 1-6 0V3z" />
+                  <path d="M3.5 6.5A.5.5 0 0 1 4 7v1a4 4 0 0 0 8 0V7a.5.5 0 0 1 1 0v1a5 5 0 0 1-4.5 4.975V15h3a.5.5 0 0 1 0 1h-7a.5.5 0 0 1 0-1h3v-2.025A5 5 0 0 1 3 8V7a.5.5 0 0 1 .5-.5z" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div>
+            <label for="colores_tapas" class="form-label">Colores tapas</label>
+            <div class="input-group">
+              <input type="text" id="colores_tapas" name="Colores tapas" class="input-field">
+              <button type="button" class="voice-btn" data-target="colores_tapas">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M5 3a3 3 0 0 1 6 0v5a3 3 0 0 1-6 0V3z" />
+                  <path d="M3.5 6.5A.5.5 0 0 1 4 7v1a4 4 0 0 0 8 0V7a.5.5 0 0 1 1 0v1a5 5 0 0 1-4.5 4.975V15h3a.5.5 0 0 1 0 1h-7a.5.5 0 0 1 0-1h3v-2.025A5 5 0 0 1 3 8V7a.5.5 0 0 1 .5-.5z" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="md:col-span-2">
+            <label for="acabados_tapa" class="form-label">Acabados tapa (laminado/barniz mate/brillante, UV, etc.)</label>
+            <div class="input-group">
+              <input type="text" id="acabados_tapa" name="Acabados tapa" class="input-field">
+              <button type="button" class="voice-btn" data-target="acabados_tapa">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M5 3a3 3 0 0 1 6 0v5a3 3 0 0 1-6 0V3z" />
+                  <path d="M3.5 6.5A.5.5 0 0 1 4 7v1a4 4 0 0 0 8 0V7a.5.5 0 0 1 1 0v1a5 5 0 0 1-4.5 4.975V15h3a.5.5 0 0 1 0 1h-7a.5.5 0 0 1 0-1h3v-2.025A5 5 0 0 1 3 8V7a.5.5 0 0 1 .5-.5z" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div>
+            <label for="encuadernacion" class="form-label">Encuadernación</label>
+            <div class="input-group">
+              <input type="text" id="encuadernacion" name="Encuadernación" class="input-field">
+              <button type="button" class="voice-btn" data-target="encuadernacion">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M5 3a3 3 0 0 1 6 0v5a3 3 0 0 1-6 0V3z" />
+                  <path d="M3.5 6.5A.5.5 0 0 1 4 7v1a4 4 0 0 0 8 0V7a.5.5 0 0 1 1 0v1a5 5 0 0 1-4.5 4.975V15h3a.5.5 0 0 1 0 1h-7a.5.5 0 0 1 0-1h3v-2.025A5 5 0 0 1 3 8V7a.5.5 0 0 1 .5-.5z" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="form-section">
+        <h2 class="section-title">Material asignado</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6">
+          <div>
+            <label for="papel_interior" class="form-label">Tipo, gramaje y formato de papel para interior</label>
+            <div class="input-group">
+              <input type="text" id="papel_interior" name="Papel para interior" class="input-field">
+              <button type="button" class="voice-btn" data-target="papel_interior">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M5 3a3 3 0 0 1 6 0v5a3 3 0 0 1-6 0V3z" />
+                  <path d="M3.5 6.5A.5.5 0 0 1 4 7v1a4 4 0 0 0 8 0V7a.5.5 0 0 1 1 0v1a5 5 0 0 1-4.5 4.975V15h3a.5.5 0 0 1 0 1h-7a.5.5 0 0 1 0-1h3v-2.025A5 5 0 0 1 3 8V7a.5.5 0 0 1 .5-.5z" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div>
+            <label for="cantidad_papel_interior" class="form-label">Cantidad de papel para interior</label>
+            <div class="input-group">
+              <input type="text" id="cantidad_papel_interior" name="Cantidad papel interior" class="input-field">
+              <button type="button" class="voice-btn" data-target="cantidad_papel_interior">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M5 3a3 3 0 0 1 6 0v5a3 3 0 0 1-6 0V3z" />
+                  <path d="M3.5 6.5A.5.5 0 0 1 4 7v1a4 4 0 0 0 8 0V7a.5.5 0 0 1 1 0v1a5 5 0 0 1-4.5 4.975V15h3a.5.5 0 0 1 0 1h-7a.5.5 0 0 1 0-1h3v-2.025A5 5 0 0 1 3 8V7a.5.5 0 0 1 .5-.5z" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div>
+            <label for="papel_tapa" class="form-label">Tipo, gramaje y formato de papel para tapa</label>
+            <div class="input-group">
+              <input type="text" id="papel_tapa" name="Papel para tapa" class="input-field">
+              <button type="button" class="voice-btn" data-target="papel_tapa">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M5 3a3 3 0 0 1 6 0v5a3 3 0 0 1-6 0V3z" />
+                  <path d="M3.5 6.5A.5.5 0 0 1 4 7v1a4 4 0 0 0 8 0V7a.5.5 0 0 1 1 0v1a5 5 0 0 1-4.5 4.975V15h3a.5.5 0 0 1 0 1h-7a.5.5 0 0 1 0-1h3v-2.025A5 5 0 0 1 3 8V7a.5.5 0 0 1 .5-.5z" />
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div>
+            <label for="cantidad_papel_tapa" class="form-label">Cantidad de papel para tapa</label>
+            <div class="input-group">
+              <input type="text" id="cantidad_papel_tapa" name="Cantidad papel tapa" class="input-field">
+              <button type="button" class="voice-btn" data-target="cantidad_papel_tapa">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                  <path d="M5 3a3 3 0 0 1 6 0v5a3 3 0 0 1-6 0V3z" />
+                  <path d="M3.5 6.5A.5.5 0 0 1 4 7v1a4 4 0 0 0 8 0V7a.5.5 0 0 1 1 0v1a5 5 0 0 1-4.5 4.975V15h3a.5.5 0 0 1 0 1h-7a.5.5 0 0 1 0-1h3v-2.025A5 5 0 0 1 3 8V7a.5.5 0 0 1 .5-.5z" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="mt-8 pt-5 border-t border-gray-200">
+        <div class="flex justify-end">
+          <button type="submit" class="submit-btn">
+            Enviar por Mail
+          </button>
+        </div>
+      </div>
+    </form>
+  </main>
+
+  <div id="toast" class="toast-message opacity-0">
+    Abriendo cliente de correo...
+  </div>
+
+</div>

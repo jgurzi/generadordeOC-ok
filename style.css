@@ -1,0 +1,129 @@
+/* Base y Tipografía */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap");
+
+body {
+  font-family: "Inter", sans-serif;
+  /* Fondo más oscuro y moderno */
+  background-color: #f3f4f6;
+  color: #1f2937;
+}
+
+/* Estilos de Sección y Títulos */
+.form-section {
+  /* Línea lateral más gruesa y en color de acento */
+  border-left: 4px solid #3b82f6; /* Azul brillante */
+  padding-left: 1.5rem;
+  margin-top: 2.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.section-title {
+  font-size: 1.25rem; /* text-xl */
+  font-weight: 700; /* font-bold */
+  color: #1f2937;
+  margin-bottom: 1.5rem;
+  margin-left: -1.8rem; /* Para que el título se alinee con la línea */
+}
+
+/* Estilos de Campos e Input */
+.form-label {
+  display: block;
+  font-size: 0.875rem; /* text-sm */
+  font-weight: 600; /* font-semibold */
+  color: #374151;
+  margin-bottom: 0.5rem;
+  letter-spacing: 0.05em; /* Separación de letras para los labels */
+}
+
+.input-group {
+  position: relative;
+}
+
+.input-field {
+  display: block;
+  width: 100%;
+  /* Estilos más limpios y modernos */
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem; /* rounded-lg */
+  padding: 0.75rem; /* p-3 */
+  font-size: 0.875rem;
+  transition: all 0.2s;
+  padding-right: 40px; /* Espacio para el micrófono */
+}
+
+.input-field:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25); /* Anillo de enfoque azul */
+  outline: none;
+}
+
+/* Botón de Voz */
+.voice-btn {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+  color: #9ca3af; /* Gris sutil */
+  transition: color 0.2s, transform 0.2s;
+}
+
+.voice-btn:hover {
+  color: #3b82f6; /* Azul al pasar el mouse */
+}
+
+.voice-btn.listening {
+  color: #ef4444; /* Rojo para indicar grabación */
+  animation: pulse 1.5s infinite;
+}
+
+/* Animación de Pulso (Escuchando) */
+@keyframes pulse {
+  0%,
+  100% {
+    transform: translateY(-50%) scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: translateY(-50%) scale(1.15);
+    opacity: 0.8;
+  }
+}
+
+/* Botón de Envío */
+.submit-btn {
+  width: 100%;
+  max-width: 250px;
+  background-color: #1f2937; /* Gris oscuro fuerte */
+  color: white;
+  font-weight: 700;
+  padding: 0.75rem 2rem;
+  border-radius: 0.5rem;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #374151;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  transform: translateY(-2px);
+}
+
+/* Mensaje Toast */
+.toast-message {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #10b981; /* Verde esmeralda */
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+    0 2px 4px -2px rgba(0, 0, 0, 0.06);
+  transition: opacity 0.3s ease-in-out;
+  z-index: 100;
+}
